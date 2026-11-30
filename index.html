@@ -85,14 +85,54 @@ dl { margin: 20px 0 0; } dl div { padding: 11px 0; border-bottom: 1px solid var(
   .path figure:first-child { grid-row: auto; } .path figure:first-child img { height: 320px; } .end { gap: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .gate { animation: none; } html { scroll-behavior: auto; } }
+
+/* --- warm pass (Nov 30): animals, toys, more colour, no dark barred entrance --- */
+:root { --pur: #6b4590; --deep: #4f3070; --bars: repeating-linear-gradient(90deg, #8a5fb0 0 40px, #7a4fa0 40px 46px, #a27cc6 46px 50px); --peach: #fff1dc; --mint: #e4f5ef; --sun: #ffd37a; }
+body { background: #f7ecfa; }
+.hero { background: url(img/pets-lilac.svg) 0 0/560px, linear-gradient(120deg, #ffe6cf, #f7ecfa 55%, #fbd9e7); }
+.hero > img { position: absolute; right: 0; top: 0; width: 46%; height: 100%; object-position: 50% 50%; border-radius: 46% 0 0 46% / 60% 0 0 60%; }
+.hero::after { display: none; }
+.say { color: var(--ink); max-width: 560px; } .name { color: var(--pink); font-size: 21px; } h1 { color: var(--deep); font-size: clamp(42px, 5.6vw, 76px); }
+.gate { transform: translateX(-102%); }
+.btn { border-radius: 26px; } .btn.w { background: var(--deep); color: #fff; } .btn.w:hover { background: var(--pur); }
+.tabs a:nth-child(2) { background: #ffe0b0; } .tabs a:nth-child(3) { background: #c9ecdf; } .tabs a:nth-child(4) { background: #fbcfe0; }
+.pals { position: absolute; z-index: 2; left: 41%; bottom: -2px; width: clamp(250px, 27vw, 400px); }
+.desk { background: url(img/pets-plum.svg) 0 0/560px, var(--pur); } .card { border-radius: 0 0 22px 22px; background: var(--card); overflow: hidden; } .side { background: var(--mint); }
+input[type=text], input[type=date] { background: #f7ecfa; border-radius: 10px 10px 0 0; }
+.care { background: url(img/pets-peach.svg) 0 0/560px, var(--peach); } .care ul { background: #fffdf7; border-radius: 22px; padding: 14px 30px; } .care li { border-color: #f3dcb9; } .care li:last-child { border: 0; } .big h2 { color: var(--deep); }
+.big p { font-weight: 500; }
+.log { background: url(img/pets-mint.svg) 0 0/560px, var(--mint); } .log ol { background: #fffdf7; border-radius: 22px; padding: 10px clamp(20px, 4vw, 50px); } .log li:first-child { border: 0; } .log li { border-color: #c9ecdf; } .log b { color: var(--pink); } .log h2 { color: var(--deep); }
+.find { background: url(img/pets-plum.svg) 0 0/560px, var(--deep); } .path img { border-radius: 18px; } .end { background: var(--deep); margin-top: 40px; }
+@media (max-width: 760px) {
+  .hero { height: auto; max-height: none; min-height: 0; padding-bottom: 0; } .hero > img { position: static; width: 100%; height: 270px; border-radius: 0 0 50% 50% / 0 0 18% 18%; }
+  .gate { transform: translateX(-102%); } .say { position: static; padding: 26px 20px 0; max-width: none; } .name { margin-bottom: 8px; } .sub { margin: 12px auto 20px; }
+  .pals { position: static; display: block; margin: 22px auto -1px; width: 270px; } .desk { padding-top: 0; } .menu summary { border-radius: 16px; }
+}
+
+/* polish: clear space behind text, cat not covered, footer textured */
+.hero > img { object-position: 50% 20%; }
+.say::before, .big::before, .log h2::before, .find h2::before { content: ""; position: absolute; inset: -34px -44px; z-index: -1; filter: blur(18px); border-radius: 40px; }
+.say, .big, .log h2, .find h2 { isolation: isolate; } .big, .log h2, .find h2 { position: relative; }
+.log h2 { width: fit-content; }
+.say::before { background: #fbe9ea; } .big::before { background: var(--peach); } .log h2::before { background: var(--mint); inset: -14px -24px; } .find h2::before { background: var(--deep); inset: -10px 60px -10px 40px; }
+.pals { left: 33%; width: clamp(230px, 24vw, 350px); }
+.path figcaption { background: var(--deep); width: fit-content; padding: 6px 14px 6px 0; }
+.end { background: #43285ae8; margin: 46px clamp(14px, 5vw, 80px) 0; border-radius: 22px 22px 0 0; padding: 48px clamp(24px, 3vw, 50px) 60px; }
+@media (max-width: 760px) { .say { position: relative; left: 0; right: 0; bottom: 0; } .say::before { inset: 6px 8px -6px; } .pals { width: 270px; } .big::before { inset: -20px -10px; } .find h2::before { inset: -10px 0; } .hero > img { object-position: 50% 12%; } }
 </style>
 <style>body{margin:0}</style>
 </head>
 <body>
 <header class="hero" id="top">
-<img src="img/door.webp" alt="The entrance of Animalito Veterinary Centre, with its purple gate and Dogs of the World poster">
+<img src="img/welcome.webp" alt="The Dogs of the World poster on the door of Animalito Veterinary Centre">
 <div class="gate" aria-hidden="true"></div>
-<div class="say"><p class="name">Animalito Veterinary Centre</p><h1>Come in. We treat pets here.</h1><p class="sub">Dogs, cats and other animals. Abeka Road, Tesano. Monday to Friday 8:30 to 5, Saturday 9 to 3.</p><div class="acts"><a class="btn" href="#visit">Request a visit</a><a class="btn w" href="tel:+233208181751">Call 020 818 1751</a></div></div>
+<div class="say"><p class="name">Animalito Veterinary Centre</p><h1>They’re family. Bring them in.</h1><p class="sub">Dogs, cats and other animals. Abeka Road, Tesano. Monday to Friday 8:30 to 5, Saturday 9 to 3.</p><div class="acts"><a class="btn" href="#visit">Request a visit</a><a class="btn w" href="tel:+233208181751">Call 020 818 1751</a></div></div>
+<svg class="pals" viewBox="0 0 420 190" role="img" aria-label="A dog and a cat looking over the card">
+<g><path d="M62 190q-4-118 78-122q82 4 78 122z" fill="#c98a4b"/><path d="M70 92q-36-4-40 54q4 30 30 26q22-12 24-66z" fill="#8f5a2c"/><path d="M210 92q36-4 40 54q-4 30-30 26q-22-12-24-66z" fill="#8f5a2c"/>
+<ellipse cx="140" cy="158" rx="44" ry="36" fill="#f6dfc0"/><ellipse cx="140" cy="138" rx="15" ry="11" fill="#2c1a3d"/><path d="M140 149v9m-18 2q9 11 18 0q9 11 18 0" fill="none" stroke="#2c1a3d" stroke-width="4" stroke-linecap="round"/><path d="M131 168q9 22 18 0z" fill="#f0708f"/>
+<circle cx="108" cy="114" r="9" fill="#2c1a3d"/><circle cx="172" cy="114" r="9" fill="#2c1a3d"/><circle cx="111" cy="111" r="3" fill="#fff"/><circle cx="175" cy="111" r="3" fill="#fff"/></g>
+<g><path d="M264 190q-4-70 8-118l34 24q22-6 44 0l34-24q12 48 8 118z" fill="#f2b25a"/><path d="M278 92l20 16-18 12zM378 92l-20 16 18 12z" fill="#f48fb1"/><path d="M318 98v22M328 96v28M338 98v22" stroke="#cf8530" stroke-width="5" stroke-linecap="round"/>
+<circle cx="300" cy="142" r="8" fill="#2c1a3d"/><circle cx="356" cy="142" r="8" fill="#2c1a3d"/><circle cx="303" cy="139" r="3" fill="#fff"/><circle cx="359" cy="139" r="3" fill="#fff"/><path d="M321 155h14l-7 8z" fill="#e0527f"/><path d="M328 163v4m-12 2q6 8 12 0q6 8 12 0" fill="none" stroke="#2c1a3d" stroke-width="3.5" stroke-linecap="round"/><path d="M288 160l-36-6M288 168l-36 4M368 160l36-6M368 168l36 4" stroke="#fff6e6" stroke-width="3" stroke-linecap="round"/></g></svg>
 <nav class="tabs" aria-label="Page"><a href="#visit">Pet card</a><a href="#care">What we do</a><a href="#owners">Pet owners</a><a href="#find">Find us</a></nav>
 </header>
 <details class="menu"><summary aria-label="Menu">☰</summary><nav><a href="#visit">Pet card</a><a href="#care">What we do</a><a href="#owners">Pet owners</a><a href="#find">Find us</a><a href="tel:+233208181751">Call us</a></nav></details>
