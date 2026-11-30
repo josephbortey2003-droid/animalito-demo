@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Animalito Veterinary Centre · Abeka Road, Tesano, Accra</title>
+<meta name="description" content="Animalito Veterinary Centre, Abeka Road, Tesano, Accra. Consultations, vaccines, deworming, microchipping and pet passports for dogs, cats and other animals. Call or WhatsApp 020 818 1751.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Mukta:wght@400;500;600;700&display=swap">
+<style>
+/* Animalito (Nov 30 2026). Skeleton: their purple gate slides open on a pet health card. See ../SIMILARITY.md */
+:root { --pur: #43285a; --deep: #2c1a3d; --lil: #ece4f1; --pink: #c4185c; --card: #fffdf7; --ink: #261a30; --mute: #5d5168; --line: #d9cde2; --d: "Zilla Slab", Georgia, serif; --b: "Mukta", system-ui, sans-serif;
+  --bars: repeating-linear-gradient(90deg, #4d2f67 0 26px, #39214e 26px 31px, #2c1a3d 31px 38px, #533470 38px 41px);
+  --lattice: repeating-linear-gradient(45deg, #0000 0 17px, #ffffff12 17px 20px), repeating-linear-gradient(-45deg, #0000 0 17px, #ffffff12 17px 20px);
+  --ruled: repeating-linear-gradient(#0000 0 33px, #f5f0f7 33px 34px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; background: var(--lil); color: var(--ink); font: 400 18px/1.6 var(--b); overflow-x: clip; }
+h1, h2, p { margin: 0; } h1, h2 { font-family: var(--d); line-height: 1.08; text-wrap: balance; }
+a { color: inherit; } img { display: block; width: 100%; object-fit: cover; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+.hero { position: relative; height: min(88vh, 780px); min-height: 560px; overflow: hidden; background: var(--deep); }
+.hero > img { height: 100%; object-position: 60% 40%; }
+.hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #150c1ee0 0, #150c1eb0 42%, #150c1e00 78%); }
+.gate { position: absolute; inset: 0; background: var(--bars); z-index: 1; transform: translateX(-97%); animation: open 1.7s cubic-bezier(.7, 0, .2, 1) .15s backwards; }
+@keyframes open { from { transform: none; } }
+.say { position: absolute; z-index: 2; left: clamp(64px, 8vw, 120px); bottom: clamp(64px, 12vh, 120px); color: #fff; max-width: 620px; }
+.name { font: 600 19px/1.3 var(--b); margin-bottom: 16px; }
+h1 { font-size: clamp(42px, 6.2vw, 82px); }
+.sub { margin: 18px 0 28px; font-size: 20px; max-width: 34ch; }
+.btn { display: inline-block; min-height: 52px; padding: 12px 26px; border-radius: 4px; background: var(--pink); color: #fff; font: 600 18px/28px var(--b); text-decoration: none; border: 0; cursor: pointer; }
+.btn:hover { background: #a3114a; } .btn.w { background: #fff; color: var(--ink); } .btn.w:hover { background: var(--lil); }
+.acts { display: flex; gap: 12px; flex-wrap: wrap; }
+.tabs { position: absolute; z-index: 3; right: clamp(0px, 5vw, 80px); bottom: 0; display: flex; align-items: flex-end; gap: 4px; }
+.tabs a { padding: 10px 20px; background: var(--line); border-radius: 8px 8px 0 0; text-decoration: none; font-weight: 600; font-size: 16px; }
+.tabs a:first-child { background: var(--card); padding-block: 14px; } .tabs a:hover { background: #fff; }
+.menu { display: none; }
+.desk { background: var(--lattice), var(--pur); padding: 0 clamp(16px, 5vw, 80px) 90px; }
+.card { background: var(--ruled), var(--card); max-width: 1240px; margin: auto; display: grid; grid-template-columns: 1.35fr 1fr; box-shadow: 0 30px 60px #0005; }
+.card > * { padding: clamp(26px, 4.2vw, 60px); min-width: 0; }
+.fill { border-right: 2px dashed var(--line); } h2 { font-size: clamp(32px, 3.6vw, 50px); }
+.fill > p { color: var(--mute); margin: 8px 0 22px; }
+label, legend { font-weight: 600; font-size: 16px; display: block; padding: 0; } fieldset { border: 0; margin: 0; padding: 0; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+input[type=text], input[type=date] { width: 100%; min-height: 48px; border: 0; border-bottom: 2px solid var(--pur); background: #f6f0f9; font: 500 18px var(--b); padding: 8px 10px; color: var(--ink); border-radius: 0; }
+.pick { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 4px 0 18px; }
+.pick label { font-weight: 500; font-size: 17px; min-height: 44px; display: flex; align-items: center; gap: 9px; cursor: pointer; }
+.pick input { width: 22px; height: 22px; accent-color: var(--pink); margin: 0; }
+.f { margin-bottom: 20px; } .fill > .msg { color: #a3114a; font-weight: 600; min-height: 29px; margin: 0 0 10px; }
+.pet { font: 700 clamp(34px, 3.8vw, 54px)/1.05 var(--d); color: var(--pur); overflow-wrap: anywhere; }
+dl { margin: 20px 0 0; } dl div { padding: 11px 0; border-bottom: 1px solid var(--line); } dt { font-size: 15px; color: var(--mute); } dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.side small { display: block; color: var(--mute); font-size: 16px; margin-top: 20px; }
+.care { padding: 100px clamp(20px, 7vw, 110px); background: radial-gradient(#43285a1f 2px, #0000 2.5px) 0 0/26px 26px, var(--lil); display: grid; grid-template-columns: 1.5fr 1fr; gap: clamp(30px, 6vw, 90px); align-items: start; }
+.big h2 { font-size: clamp(40px, 5.4vw, 72px); margin-bottom: 22px; } .big p { max-width: 44ch; font-size: 20px; }
+.big .q { border-top: 3px solid var(--pink); margin-top: 34px; padding-top: 18px; font-size: 18px; } .q span { color: var(--mute); }
+.care ul { list-style: none; margin: 0; padding: 0; } .care li { padding: 15px 0; border-bottom: 1px solid #bfaecd; }
+.care li b { font: 600 23px/1.2 var(--d); display: block; } .care li span { color: var(--mute); font-size: 17px; }
+.log { background: var(--ruled), var(--card); padding: 100px clamp(20px, 7vw, 110px); }
+.log ol { list-style: none; padding: 0; margin: 40px 0 0; }
+.log li { display: grid; grid-template-columns: minmax(120px, .5fr) 2fr; gap: 30px; padding: 24px 0; border-top: 2px solid var(--pur); align-items: baseline; }
+.log b { font: 700 30px/1.1 var(--d); color: var(--pur); } .log q { font: 500 23px/1.4 var(--d); quotes: "\201C" "\201D"; }
+.log li:first-child b { font-size: clamp(54px, 8vw, 104px); } .log li:first-child q { font-size: clamp(28px, 3.6vw, 46px); line-height: 1.15; }
+.log cite { display: block; font: 400 16px/1.5 var(--b); color: var(--mute); margin-top: 8px; }
+.find { background: var(--lattice), var(--deep); color: #fff; padding: 90px 0 0; }
+.find h2 { padding: 0 clamp(20px, 7vw, 110px); max-width: 16ch; box-sizing: content-box; font-size: clamp(38px, 5vw, 66px); }
+.path { display: grid; grid-template-columns: 2.1fr 1fr; gap: 14px; margin: 38px clamp(20px, 7vw, 110px) 0; }
+.path figure { margin: 0; } .path figure:first-child { grid-row: span 2; } .path figcaption { padding: 8px 0 4px; font-size: 17px; }
+.path img { height: 250px; } .path figure:first-child img { height: 558px; }
+.end { padding: 54px clamp(20px, 7vw, 110px) 76px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 34px; }
+.end b { display: block; font: 600 24px var(--d); margin-bottom: 6px; } .end a { min-height: 44px; display: inline-flex; align-items: center; }
+@media (max-width: 760px) {
+  .hero { height: 92vh; height: 92svh; min-height: 540px; max-height: 820px; }
+  .hero::after { background: linear-gradient(#150c1e66, #150c1e40 30%, #150c1ef2 80%); }
+  .gate { transform: translateX(-101%); } .tabs { display: none; }
+  .say { left: 20px; right: 20px; bottom: 38px; text-align: center; } .sub { margin-inline: auto; } .acts { justify-content: center; }
+  .menu { display: block; position: fixed; top: 14px; right: 14px; z-index: 20; }
+  .menu summary { list-style: none; width: 54px; height: 54px; background: var(--card); display: grid; place-items: center; font-size: 27px; cursor: pointer; box-shadow: 0 3px 14px #0006; }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu nav { position: absolute; right: 0; top: 54px; width: 250px; background: var(--card); padding: 6px 22px; box-shadow: 0 14px 30px #0006; }
+  .menu nav a { display: block; padding: 14px 0; text-decoration: none; font: 600 21px var(--d); border-bottom: 1px solid var(--line); }
+  .desk { padding: 34px 14px 60px; } .card, .care, .row, .path, .end { grid-template-columns: minmax(0, 1fr); } .row { gap: 0; }
+  .card > * { padding: 28px 20px; } .fill { border: 0; border-bottom: 2px dashed var(--line); }
+  .care, .log { padding-block: 70px; } .log li { grid-template-columns: 1fr; gap: 8px; }
+  .path figure:first-child { grid-row: auto; } .path figure:first-child img { height: 320px; } .end { gap: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .gate { animation: none; } html { scroll-behavior: auto; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<header class="hero" id="top">
+<img src="img/door.webp" alt="The entrance of Animalito Veterinary Centre, with its purple gate and Dogs of the World poster">
+<div class="gate" aria-hidden="true"></div>
+<div class="say"><p class="name">Animalito Veterinary Centre</p><h1>Come in. We treat pets here.</h1><p class="sub">Dogs, cats and other animals. Abeka Road, Tesano. Monday to Friday 8:30 to 5, Saturday 9 to 3.</p><div class="acts"><a class="btn" href="#visit">Request a visit</a><a class="btn w" href="tel:+233208181751">Call 020 818 1751</a></div></div>
+<nav class="tabs" aria-label="Page"><a href="#visit">Pet card</a><a href="#care">What we do</a><a href="#owners">Pet owners</a><a href="#find">Find us</a></nav>
+</header>
+<details class="menu"><summary aria-label="Menu">☰</summary><nav><a href="#visit">Pet card</a><a href="#care">What we do</a><a href="#owners">Pet owners</a><a href="#find">Find us</a><a href="tel:+233208181751">Call us</a></nav></details>
+<main>
+<section class="desk" id="visit"><div class="card">
+<form class="fill" id="form" novalidate><h2>Start your pet’s card</h2><p>Fill it in and send it on WhatsApp.</p>
+<div class="row"><div class="f"><label for="pet">Pet’s name</label><input id="pet" type="text" maxlength="30" autocomplete="off"></div><div class="f"><label for="owner">Your name</label><input id="owner" type="text" maxlength="40" autocomplete="name"></div></div>
+<fieldset><legend>Animal</legend><div class="pick"><label><input type="radio" name="kind" value="Dog" checked>Dog</label><label><input type="radio" name="kind" value="Cat">Cat</label><label><input type="radio" name="kind" value="Other animal">Other animal</label></div></fieldset>
+<fieldset><legend>What do you need?</legend><div class="pick"><label><input type="checkbox" name="need" value="Consultation">Consultation</label><label><input type="checkbox" name="need" value="Vaccines">Vaccines</label><label><input type="checkbox" name="need" value="Deworming">Deworming</label><label><input type="checkbox" name="need" value="Microchip">Microchip</label><label><input type="checkbox" name="need" value="Pet passport">Pet passport</label></div></fieldset>
+<div class="row"><div class="f"><label for="day">Day you’d like</label><input id="day" type="date"></div><div class="f"><label for="note">Anything to tell the vet?</label><input id="note" type="text" maxlength="160" autocomplete="off"></div></div>
+<p class="msg" id="msg" role="status"></p><button class="btn" type="submit">Send on WhatsApp</button></form>
+<aside class="side"><p class="pet" id="oPet">Your pet</p><dl><div><dt>Animal</dt><dd id="oKind">Dog</dd></div><div><dt>Owner</dt><dd id="oOwner">Not filled yet</dd></div><div><dt>Needs</dt><dd id="oNeed">Not chosen yet</dd></div><div><dt>Day</dt><dd id="oDay">Any day, Monday to Saturday</dd></div><div><dt>Note</dt><dd id="oNote">None</dd></div></dl><small>Urgent? Don’t wait for a reply, call <a href="tel:+233208181751">020 818 1751</a>.</small></aside>
+</div></section>
+<section class="care" id="care"><div class="big"><h2>See a vet, and pick up pet food too.</h2><p>Consultations and general clinical care for dogs, cats and other animals, with help if your pet is travelling.</p><p class="q">“They also sell lots of Pet Food and other pet products which also makes it one stop shop”<br><span>Sameer Thakkar, Google review</span></p></div>
+<ul><li><b>Consultation</b><span>Have your animal seen by a vet</span></li><li><b>Vaccines</b></li><li><b>Deworming</b></li><li><b>Microchipping</b><span>Pet travel support</span></li><li><b>Pet passports</b><span>Pet travel support</span></li></ul></section>
+<section class="log" id="owners"><h2>They keep coming back</h2><ol><li><b>2012</b><div><q>Have been well cared for... since 2012</q><cite>Kiwi, Google review</cite></div></li><li><b>2021</b><div><q>I have been taking precious Spencer( cat ) here since 2021. Dr Edna and her team are amazing! 10/10</q><cite>Dorothy Afua, Google review</cite></div></li><li><b>2026</b><div><q>Great service. Very polite and experienced doctor Miss Edna Amoah</q><cite>Amir Sheikh, Google review</cite></div></li></ol></section>
+<section class="find" id="find"><h2>Look for the pink and white building.</h2><div class="path"><figure><img src="img/building.webp" alt="The pink and white building with parking in front"><figcaption>1. The building</figcaption></figure><figure><img src="img/walk.webp" alt="The walkway outside the clinic"><figcaption>2. The walkway</figcaption></figure><figure><img src="img/door.webp" alt="The purple gate at the clinic door"><figcaption>3. The purple gate</figcaption></figure></div>
+<div class="end"><div><b>Where</b>Abeka Road, Tesano, Accra<br>Plus code HQX9+95<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Animalito+Veterinary+Centre+Accra">Get directions</a></div><div><b>When</b>Monday to Friday, 8:30 am to 5 pm<br>Saturday, 9 am to 3 pm<br>Sunday, closed</div><div><b>Call</b><a href="tel:+233208181751">020 818 1751</a><br><a href="tel:+233302241296">030 224 1296</a></div></div></section>
+</main>
+<script>
+(function () {
+  const $ = i => document.getElementById(i), f = $('form'), p = n => String(n).padStart(2, '0'), t = new Date();
+  $('day').min = t.getFullYear() + '-' + p(t.getMonth() + 1) + '-' + p(t.getDate());
+  const nice = x => x.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+  const SUN = 'The clinic is closed on Sundays. Please pick another day.';
+  const get = () => { const v = $('day').value; return { pet: $('pet').value.trim(), owner: $('owner').value.trim(), kind: f.querySelector('[name=kind]:checked').value, need: [...f.querySelectorAll('[name=need]:checked')].map(x => x.value), note: $('note').value.trim(), day: v ? new Date(v + 'T12:00') : null }; };
+  function draw() {
+    const g = get(), sunday = g.day && g.day.getDay() === 0;
+    $('oPet').textContent = g.pet || 'Your pet'; $('oKind').textContent = g.kind; $('oOwner').textContent = g.owner || 'Not filled yet';
+    $('oNeed').textContent = g.need.join(', ') || 'Not chosen yet'; $('oDay').textContent = g.day ? nice(g.day) : 'Any day, Monday to Saturday';
+    $('oNote').textContent = g.note || 'None'; $('msg').textContent = sunday ? SUN : '';
+  }
+  f.addEventListener('input', draw);
+  f.addEventListener('submit', e => {
+    e.preventDefault(); draw(); const g = get(); let m = '';
+    if (!g.pet) m = 'Please add your pet’s name.';
+    else if (!g.owner) m = 'Please add your name.';
+    else if (!g.need.length) m = 'Please choose what you need.';
+    else if (g.day && g.day.getDay() === 0) m = SUN;
+    else if (g.day && $('day').value < $('day').min) m = 'Please pick today or a later day.';
+    if (m) { $('msg').textContent = m; return; }
+    const s = ['Hello Animalito, I would like to request a visit.', '', 'Pet: ' + g.pet + ' (' + g.kind + ')', 'Owner: ' + g.owner, 'Needs: ' + g.need.join(', '), 'Day: ' + (g.day ? nice(g.day) : 'Any day, Monday to Saturday')];
+    if (g.note) s.push('Note: ' + g.note);
+    window.open('https://wa.me/233208181751?text=' + encodeURIComponent(s.join('\n')), '_blank');
+  });
+  document.querySelectorAll('.menu a').forEach(a => a.addEventListener('click', () => { a.closest('details').open = false; }));
+  draw();
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/animalito-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
