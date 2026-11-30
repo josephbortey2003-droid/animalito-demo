@@ -119,6 +119,17 @@ input[type=text], input[type=date] { background: #f7ecfa; border-radius: 10px 10
 .path figcaption { background: var(--deep); width: fit-content; padding: 6px 14px 6px 0; }
 .end { background: #43285ae8; margin: 46px clamp(14px, 5vw, 80px) 0; border-radius: 22px 22px 0 0; padding: 48px clamp(24px, 3vw, 50px) 60px; }
 @media (max-width: 760px) { .say { position: relative; left: 0; right: 0; bottom: 0; } .say::before { inset: 6px 8px -6px; } .pals { width: 270px; } .big::before { inset: -20px -10px; } .find h2::before { inset: -10px 0; } .hero > img { object-position: 50% 12%; } }
+
+/* fit: tablets stack, small laptops get clear space */
+.say { bottom: clamp(96px, 15vh, 130px); max-width: min(560px, 42vw); }
+.pals { width: clamp(210px, 19vw, 300px); }
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero { height: auto; max-height: none; min-height: 0; } .hero > img { position: static; width: 100%; height: 360px; border-radius: 0 0 50% 50% / 0 0 18% 18%; }
+  .say { position: relative; left: 0; right: 0; bottom: 0; max-width: none; padding: 34px 40px 0; text-align: center; } .say::before { inset: 10px 60px -6px; } .sub { margin-inline: auto; } .acts { justify-content: center; }
+  .pals { position: static; display: block; margin: 26px auto 58px; width: 280px; }
+  .card { grid-template-columns: minmax(0, 1fr); } .fill { border: 0; }
+}
+@media (max-width: 760px) { .say { max-width: none; bottom: 0; } .pals { width: 270px; } }
 </style>
 <style>body{margin:0}</style>
 </head>
